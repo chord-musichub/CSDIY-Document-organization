@@ -25,10 +25,12 @@ simguide.{ps,pdf} CS:APP 模拟器使用指南
 ```
 
 这个是 archlab.pdf 的翻译文本
-[点击下载](../assets/csapp-arch-archlab-zh.md)
+[点击下载](../assets/csapp-arch-archlab-zh.txt)
 
 这个是 simguide.pdf 的翻译文本
-[点击下载](../assets/csapp-arch-simguide-zh.md)
+[点击下载](../assets/csapp-arch-simguide-zh.txt)
+
+> 下载后各位把后缀改成 .md 就可以正常观看了
 
 以下是 Makefile 的文本翻译
 ```txt
